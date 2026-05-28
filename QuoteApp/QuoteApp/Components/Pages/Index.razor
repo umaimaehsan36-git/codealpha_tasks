@@ -1,0 +1,59 @@
+@page "/"
+
+@using QuoteApp.Models
+@using QuoteApp.Services
+@inject QuoteService QuoteService
+
+<PageTitle>Daily Quotes</PageTitle>
+
+<div class="page-wrapper">
+
+    <header class="site-header">
+        <span class="header-mark">&ldquo;</span>
+        <span class="header-title">Daily Quotes</span>
+    </header>
+
+    <main class="quote-stage">
+
+        <div class="card @(animating ? "fade-out" : "fade-in")">
+            <div class="quotemark open">&ldquo;</div>
+            <blockquote class="quote-text">@current.Text</blockquote>
+            <div class="quotemark close">&rdquo;</div>
+            <div class="divider"></div>
+            <p class="author-line">— @current.Author</p>
+        </div>
+
+        <button class="new-quote-btn" @onclick="NextQuote" disabled="@animating">
+            <span class="btn-icon">✦</span>
+            New Quote
+        </button>
+
+        <p class="hint">A new quote loads every time you visit or click the button.</p>
+
+    </main>
+
+    <footer class="site-footer">
+        &copy; @DateTime.Now.Year · Daily Quotes
+    </footer>
+
+</div>
+
+@code {
+    private Quote current = new();
+    private bool animating = false;
+
+    protected override void OnInitialized()
+    {
+        current = QuoteService.GetRandom();
+    }
+
+    private async Task NextQuote()
+    {
+        animating = true;
+        StateHasChanged();
+        await Task.Delay(320);
+        current = QuoteService.GetRandom();
+        animating = false;
+        StateHasChanged();
+    }
+}

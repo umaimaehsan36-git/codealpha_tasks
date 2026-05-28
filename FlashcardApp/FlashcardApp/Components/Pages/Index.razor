@@ -1,0 +1,256 @@
+@page "/"
+@using FlashcardApp.Models
+@using FlashcardApp.Services
+@inject FlashcardService CardService
+
+<PageTitle>Flashcard Quiz</PageTitle>
+
+<div class="app-container">
+
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">FlashLearn</span>
+            </div>
+            <nav class="header-nav">
+                <button class="nav-btn @(activeTab == "quiz" ? "active" : "")" @onclick='() => SetTab("quiz")'>
+                    Study
+                </button>
+                <button class="nav-btn @(activeTab == "manage" ? "active" : "")" @onclick='() => SetTab("manage")'>
+                    Manage Cards
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- STUDY TAB -->
+    @if (activeTab == "quiz")
+    {
+        <main class="quiz-main">
+            @if (cards.Count == 0)
+            {
+                <div class="empty-state">
+                    <div class="empty-icon">📭</div>
+                    <h2>No flashcards yet</h2>
+                    <p>Go to <strong>Manage Cards</strong> to add some.</p>
+                </div>
+            }
+            else
+            {
+                <!-- Progress -->
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: @((currentIndex + 1) * 100 / cards.Count)%"></div>
+                </div>
+                <div class="progress-label">Card @(currentIndex + 1) of @cards.Count</div>
+
+                <!-- Flashcard -->
+                <div class="card-scene" @onclick="ToggleAnswer">
+                    <div class="card @(showAnswer ? "flipped" : "")">
+                        <div class="card-face card-front">
+                            <span class="card-label">QUESTION</span>
+                            <p class="card-text">@cards[currentIndex].Question</p>
+                            <span class="flip-hint">Tap card to reveal answer</span>
+                        </div>
+                        <div class="card-face card-back">
+                            <span class="card-label">ANSWER</span>
+                            <p class="card-text">@cards[currentIndex].Answer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="controls">
+                    <button class="ctrl-btn prev" @onclick="Previous" disabled="@(currentIndex == 0)">
+                        ← Prev
+                    </button>
+
+                    @if (!showAnswer)
+                    {
+                        <button class="ctrl-btn reveal" @onclick="ToggleAnswer">Show Answer</button>
+                    }
+                    else
+                    {
+                        <button class="ctrl-btn hide" @onclick="ToggleAnswer">Hide Answer</button>
+                    }
+
+                    <button class="ctrl-btn next" @onclick="Next" disabled="@(currentIndex == cards.Count - 1)">
+                        Next →
+                    </button>
+                </div>
+
+                <!-- Shuffle -->
+                <div class="extra-controls">
+                    <button class="ghost-btn" @onclick="Shuffle">🔀 Shuffle</button>
+                    <button class="ghost-btn" @onclick="Reset">↩ Restart</button>
+                </div>
+            }
+        </main>
+    }
+
+    <!-- MANAGE TAB -->
+    @if (activeTab == "manage")
+    {
+        <main class="manage-main">
+            <div class="manage-header">
+                <h2>Your Flashcards <span class="badge">@cards.Count</span></h2>
+                <button class="add-btn" @onclick="OpenAddForm">+ Add Card</button>
+            </div>
+
+            <!-- Add / Edit Form -->
+            @if (showForm)
+            {
+                <div class="form-card">
+                    <h3>@(editingCard?.Id == 0 ? "New Flashcard" : "Edit Flashcard")</h3>
+                    <div class="form-group">
+                        <label>Question</label>
+                        <textarea @bind="formQuestion" placeholder="Enter your question..." rows="3"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Answer</label>
+                        <textarea @bind="formAnswer" placeholder="Enter the answer..." rows="3"></textarea>
+                    </div>
+                    @if (!string.IsNullOrWhiteSpace(formError))
+                    {
+                        <p class="form-error">@formError</p>
+                    }
+                    <div class="form-actions">
+                        <button class="save-btn" @onclick="SaveCard">Save</button>
+                        <button class="cancel-btn" @onclick="CancelForm">Cancel</button>
+                    </div>
+                </div>
+            }
+
+            <!-- Card List -->
+            <div class="card-list">
+                @foreach (var card in cards)
+                {
+                    <div class="list-item">
+                        <div class="list-content">
+                            <p class="list-question">@card.Question</p>
+                            <p class="list-answer">@card.Answer</p>
+                        </div>
+                        <div class="list-actions">
+                            <button class="edit-btn" @onclick="() => OpenEditForm(card)" title="Edit">✏️</button>
+                            <button class="delete-btn" @onclick="() => DeleteCard(card.Id)" title="Delete">🗑️</button>
+                        </div>
+                    </div>
+                }
+            </div>
+        </main>
+    }
+
+</div>
+
+@code {
+    private List<Flashcard> cards = new();
+    private int currentIndex = 0;
+    private bool showAnswer = false;
+    private string activeTab = "quiz";
+
+    // Form state
+    private bool showForm = false;
+    private Flashcard? editingCard;
+    private string formQuestion = "";
+    private string formAnswer = "";
+    private string formError = "";
+
+    protected override void OnInitialized()
+    {
+        LoadCards();
+    }
+
+    private void LoadCards()
+    {
+        cards = CardService.GetAll();
+        if (currentIndex >= cards.Count) currentIndex = 0;
+        showAnswer = false;
+    }
+
+    private void SetTab(string tab)
+    {
+        activeTab = tab;
+        if (tab == "quiz") LoadCards();
+    }
+
+    private void ToggleAnswer() => showAnswer = !showAnswer;
+
+    private void Previous()
+    {
+        if (currentIndex > 0) { currentIndex--; showAnswer = false; }
+    }
+
+    private void Next()
+    {
+        if (currentIndex < cards.Count - 1) { currentIndex++; showAnswer = false; }
+    }
+
+    private void Reset()
+    {
+        currentIndex = 0;
+        showAnswer = false;
+    }
+
+    private void Shuffle()
+    {
+        var rng = new Random();
+        cards = cards.OrderBy(_ => rng.Next()).ToList();
+        currentIndex = 0;
+        showAnswer = false;
+    }
+
+    // --- Form helpers ---
+    private void OpenAddForm()
+    {
+        editingCard = new Flashcard { Id = 0 };
+        formQuestion = "";
+        formAnswer = "";
+        formError = "";
+        showForm = true;
+    }
+
+    private void OpenEditForm(Flashcard card)
+    {
+        editingCard = card;
+        formQuestion = card.Question;
+        formAnswer = card.Answer;
+        formError = "";
+        showForm = true;
+    }
+
+    private void SaveCard()
+    {
+        if (string.IsNullOrWhiteSpace(formQuestion) || string.IsNullOrWhiteSpace(formAnswer))
+        {
+            formError = "Both question and answer are required.";
+            return;
+        }
+
+        if (editingCard!.Id == 0)
+        {
+            CardService.Add(new Flashcard { Question = formQuestion.Trim(), Answer = formAnswer.Trim() });
+        }
+        else
+        {
+            editingCard.Question = formQuestion.Trim();
+            editingCard.Answer = formAnswer.Trim();
+            CardService.Update(editingCard);
+        }
+
+        showForm = false;
+        LoadCards();
+    }
+
+    private void CancelForm()
+    {
+        showForm = false;
+        formError = "";
+    }
+
+    private void DeleteCard(int id)
+    {
+        CardService.Delete(id);
+        LoadCards();
+    }
+}

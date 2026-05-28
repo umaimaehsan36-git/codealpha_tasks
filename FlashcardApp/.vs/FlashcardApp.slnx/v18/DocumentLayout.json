@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# programs\\FlashcardApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\components\\pages\\notfound.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\flashcardapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\flashcardapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\services\\flashcardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\services\\flashcardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|e:\\c# programs\\flashcardapp\\flashcardapp\\models\\flashcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41E2CC8-7A7E-4F9E-9672-6B54A244197C}|FlashcardApp\\FlashcardApp.csproj|solutionrelative:flashcardapp\\models\\flashcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "FlashcardApp\\wwwroot\\index.html",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\wwwroot\\index.html",
+              "RelativeToolTip": "FlashcardApp\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-05-28T20:18:31.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Shared\\MainLayout.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "FlashcardApp\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:15:18.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\App.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Components\\App.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\App.razor",
+              "RelativeToolTip": "FlashcardApp\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:09:58.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotFound.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Pages\\NotFound.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Components\\Pages\\NotFound.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Pages\\NotFound.razor",
+              "RelativeToolTip": "FlashcardApp\\Components\\Pages\\NotFound.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:07:22.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Components\\Pages\\Error.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "FlashcardApp\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:07:11.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "FlashcardApp\\wwwroot\\css\\app.css",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "FlashcardApp\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAABoCAAAANTMzMzMbwCQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-28T19:58:47.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Components\\_Imports.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\_Imports.razor",
+              "RelativeToolTip": "FlashcardApp\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:11:32.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "FlashcardApp\\Components\\Routes.razor",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Components\\Routes.razor",
+              "RelativeToolTip": "FlashcardApp\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:12:22.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Flashcardservice.cs",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Services\\Flashcardservice.cs",
+              "RelativeDocumentMoniker": "FlashcardApp\\Services\\Flashcardservice.cs",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Services\\Flashcardservice.cs",
+              "RelativeToolTip": "FlashcardApp\\Services\\Flashcardservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:00:03.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Flashcard.cs",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Models\\Flashcard.cs",
+              "RelativeDocumentMoniker": "FlashcardApp\\Models\\Flashcard.cs",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\Models\\Flashcard.cs",
+              "RelativeToolTip": "FlashcardApp\\Models\\Flashcard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:59:31.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FlashcardApp",
+              "DocumentMoniker": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\FlashcardApp.csproj",
+              "RelativeDocumentMoniker": "FlashcardApp\\FlashcardApp.csproj",
+              "ToolTip": "E:\\C# programs\\FlashcardApp\\FlashcardApp\\FlashcardApp.csproj",
+              "RelativeToolTip": "FlashcardApp\\FlashcardApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T19:56:48.807Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
